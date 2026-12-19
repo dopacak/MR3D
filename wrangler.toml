@@ -1,0 +1,10 @@
+name = "mr-3d-printing"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-01-01"
+
+[vars]
+NOTIFY_EMAIL = "techd33@gmail.com"
+
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "mr-quote-uploads"
